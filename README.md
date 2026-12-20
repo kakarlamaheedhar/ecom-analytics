@@ -1,5 +1,5 @@
 # ecom-analytics
-Project: Real-Time E-Commerce Analytics Platform with an AI Context Layer
+'''Project: Real-Time E-Commerce Analytics Platform with an AI Context Layer
 
 Architecture
 Producer → Kafka → Databricks (bronze → silver) → Snowflake (dbt marts)
@@ -25,3 +25,4 @@ ecom-analytics/
 ├── tests/
 ├── .github/workflows/
 └── docs/                       # ADRs, data dictionary, screenshots, postmortem
+'''
